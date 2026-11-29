@@ -1,0 +1,8 @@
+D:\worrrk>docker compose ps
+NAME      IMAGE                  COMMAND             SERVICE   CREATED          STATUS          PORTS
+qdrant    qdrant/qdrant:latest   "./entrypoint.sh"   qdrant    15 seconds ago   Up 10 seconds   0.0.0.0:6333-6334->6333-6334/tcp, [::]:6333-6334->6333-6334/tcp
+
+D:\worrrk>curl http://localhost:6333/collections
+{"result":{"collections":[]},"status":"ok","time":0.002331265}
+D:\worrrk>
+

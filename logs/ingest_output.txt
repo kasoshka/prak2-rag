@@ -1,0 +1,12 @@
+client_requests.pdf: 19 чанков
+contract_approval.pdf: 22 чанков
+expense_reimbursement.pdf: 16 чанков
+security_policy.pdf: 17 чанков
+working_time.pdf: 16 чанков
+Всего загружено: 90
+
+-  Проверка Qdrant после ingestion 
+status = green
+points_count = 90
+dimension = 384
+distance = Cosine
